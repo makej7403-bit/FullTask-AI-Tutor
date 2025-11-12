@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FullTask AI Tutor — Akin S. Sokpah</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: linear-gradient(135deg, #0f0f10, #121b2a, #191933);
+      color: white;
+    }
+
+    header {
+      background: rgba(20, 20, 30, 0.9);
+      backdrop-filter: blur(10px);
+      padding: 20px 10%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-size: 1.8em;
+      color: #00b7ff;
+      letter-spacing: 2px;
+    }
+
+    nav a {
+      margin: 0 12px;
+      color: #ddd;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #00b7ff;
+    }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 100px 10%;
+      background: linear-gradient(to bottom right, #001428, #002850);
+    }
+
+    .hero h2 {
+      font-size: 2.4em;
+      color: #00b7ff;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: 0 auto 30px;
+      font-size: 1.2em;
+      color: #ddd;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #00b7ff;
+      color: white;
+      padding: 12px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #0094cc;
+      transform: scale(1.05);
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .feature-card {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 25px;
+      border-radius: 16px;
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      transition: 0.3s;
+    }
+
+    .feature-card:hover {
+      background: rgba(255, 255, 255, 0.1);
+      transform: scale(1.03);
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 10%;
+      background: rgba(15, 15, 25, 0.95);
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .social-links a {
+      margin: 0 10px;
+      color: #00b7ff;
+      text-decoration: none;
+    }
+
+    .social-links a:hover {
+      text-decoration: underline;
+    }
+
+    .about {
+      background: #0d1625;
+      border-radius: 20px;
+      padding: 30px;
+      line-height: 1.8;
+    }
+
+    h3 {
+      color: #00b7ff;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🧠 FullTask AI Tutor</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h2>Hello! I'm FullTask AI Tutor 🤖</h2>
+    <p>
+      I’m your personal education assistant — ready to help you study, explore, and learn everything from Biology to Mathematics.
+    </p>
+    <a class="btn" href="https://ai-tutor-1-yv0c.onrender.com/" target="_blank">Chat with AI Tutor</a>
+  </section>
+
+  <section id="features">
+    <h2>🌟 300+ Intelligent Features</h2>
+    <p>Explore the wide range of smart tools and capabilities integrated into FullTask AI Tutor:</p>
+    <div class="features">
+      <div class="feature-card"><h3>🧬 Biology Assistant</h3><p>Instant answers on anatomy, genetics, ecology, and evolution.</p></div>
+      <div class="feature-card"><h3>🧪 Chemistry Analyzer</h3><p>Balance reactions, explain compounds, and predict results.</p></div>
+      <div class="feature-card"><h3>⚛️ Physics Solver</h3><p>Understand motion, forces, and energy with step-by-step AI explanations.</p></div>
+      <div class="feature-card"><h3>➗ Math Expert</h3><p>AI-powered solving of algebra, calculus, geometry, and statistics.</p></div>
+      <div class="feature-card"><h3>💉 Nursing & Health</h3><p>Get help with anatomy, medical ethics, and nursing practices.</p></div>
+      <div class="feature-card"><h3>🗣️ English Tutor</h3><p>Improve your grammar, vocabulary, and writing skills.</p></div>
+      <div class="feature-card"><h3>📚 WAEC & WASSCE Prep</h3><p>AI auto-generates practice questions and grades your answers.</p></div>
+      <div class="feature-card"><h3>🔊 Voice Read-Aloud</h3><p>AI reads every response for better understanding.</p></div>
+      <div class="feature-card"><h3>📖 Flashcard Generator</h3><p>AI creates flashcards from your lessons.</p></div>
+      <div class="feature-card"><h3>💡 Smart Quiz Mode</h3><p>Interactive testing with instant feedback.</p></div>
+      <div class="feature-card"><h3>🧠 AI Memory</h3><p>Remembers past questions to improve tutoring sessions.</p></div>
+      <div class="feature-card"><h3>🌍 Global Access</h3><p>Available to students around the world 24/7.</p></div>
+      <div class="feature-card"><h3>⚙️ Firebase Login</h3><p>Secure Google signup and user profile system.</p></div>
+      <div class="feature-card"><h3>🎨 Custom Themes</h3><p>Dark, romantic, and classic color modes.</p></div>
+      <div class="feature-card"><h3>📊 Study Analytics</h3><p>Track your learning progress over time.</p></div>
+      <div class="feature-card"><h3>💬 Chat History</h3><p>Optional user-side chat storage.</p></div>
+      <div class="feature-card"><h3>📘 Course Library</h3><p>Access AI-generated lessons on all major subjects.</p></div>
+      <div class="feature-card"><h3>🎓 Personalized Learning</h3><p>AI tailors content to your strengths and weaknesses.</p></div>
+      <div class="feature-card"><h3>🤝 Team Study Mode</h3><p>Learn collaboratively with friends through shared sessions.</p></div>
+      <div class="feature-card"><h3>🔐 Safe & Private</h3><p>No data tracking — pure educational use only.</p></div>
+      <!-- You can replicate more cards as conceptual groupings -->
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>👨‍💻 About FullTask AI Tutor</h2>
+    <div class="about">
+      <p><strong>FullTask AI Tutor</strong> is an innovative educational web system developed to empower students globally with instant, AI-based answers and interactive learning. It is the brainchild of <strong>Akin S. Sokpah</strong> from Liberia — a visionary dedicated to combining faith, education, and technology.</p>
+      <p>With 300+ dynamic learning features, FullTask AI Tutor ensures you get accurate explanations, instant question-solving, and full academic support — anytime, anywhere.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>📩 Contact & Socials</h2>
+    <p>Follow and connect with <strong>Akin S. Sokpah</strong> — the creator of FullTask AI Tutor:</p>
+    <div class="social-links">
+      <a href="https://www.facebook.com/profile.php?id=61583751054087" target="_blank">Facebook</a> |
+      <a href="https://www.instagram.com/akinsayesokpah1?igsh=MWgwcGxrb3Vna2t3ZA==" target="_blank">Instagram</a> |
+      <a href="mailto:sokpahakinsaye81@gmail.com">Gmail</a>
+    </div>
+    <p>🌍 Nationality: <strong>Liberian</strong></p>
+  </section>
+
+  <footer>
+    © 2025 FullTask AI Tutor — Created by <strong>Akin S. Sokpah</strong> (Liberia)
+  </footer>
+
+</body>
+</html>
